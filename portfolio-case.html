@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Define el conjunto de caracteres y viewport para compatibilidad móvil -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study — bermí</title>
+
+  <!-- Precarga de Google Fonts para mejor rendimiento -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Carga de fuentes: Syne (títulos), DM Mono (código), Fraunces (detalles) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@300;400&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,300&display=swap" rel="stylesheet">
+  <!-- Estilos específicos para la página de case study -->
+  <link rel="stylesheet" href="styles/case.css">
+</head>
+<body>
+
+<!-- Cursor personalizado que sigue el movimiento del mouse -->
+<div class="cursor" id="cursor"></div>
+
+<!-- NAVEGACIÓN: Barra superior con logo y botón de retorno -->
+<nav>
+  <!-- Logo que enlaza a la página principal -->
+  <a href="portfolio-home.html" class="logo">ber<span>mi</span></a>
+  <!-- Botón para volver a la lista de trabajos -->
+  <a href="portfolio-home.html" class="back">All work</a>
+</nav>
+
+<!-- SECCIÓN HERO: Presentación del proyecto con problema inicial -->
+<section class="hero">
+  <!-- Patrón decorativo de fondo -->
+  <div class="hero-pattern"></div>
+  <!-- Indicador visual para invitar al scroll -->
+  <div class="scroll-line"><span>scroll</span></div>
+  <!-- Metadatos del proyecto: disciplinas, tags y año -->
+  <div class="hero-meta">
+    <!-- Tags de especialidades utilizadas en el proyecto -->
+    <div class="hero-tags">
+      <span class="hero-tag">UX Research</span>
+      <span class="hero-tag">Mobile</span>
+      <span class="hero-tag">AI Prototyping</span>
+      <span class="hero-tag">Fintech</span>
+    </div>
+    <!-- Año del proyecto -->
+    <span class="hero-year">2024</span>
+  </div>
+  <!-- Empresa para la que se realizó el proyecto -->
+  <div class="hero-co">Alegra</div>
+  <!-- Título principal del caso de estudio -->
+  <h1 class="hero-title">Banking<br>Reconciliation<br><em>Redesign</em></h1>
+  <!-- Hook del problema: descripción narrativa del desafío -->
+  <p class="hero-hook">Users were abandoning the reconciliation flow at a <strong>67% rate</strong> — not because the feature was broken, but because it felt like <strong>filling out a tax form at 2am.</strong></p>
+</section>
+
+<!-- BARRA DE CONTEXTO: Información clave del proyecto (rol, equipo, timeline, plataforma) -->
+<div class="context-bar">
+  <!-- Rol del diseñador en el proyecto -->
+  <div class="ctx"><div class="ctx-label">My role</div><div class="ctx-value">Lead Product Designer</div></div>
+  <!-- Composición del equipo -->
+  <div class="ctx"><div class="ctx-label">Team</div><div class="ctx-value">1 PM · 2 Devs · Me</div></div>
+  <!-- Duración total del proyecto -->
+  <div class="ctx"><div class="ctx-label">Timeline</div><div class="ctx-value">3 months</div></div>
+  <!-- Plataformas donde se implementó -->
+  <div class="ctx"><div class="ctx-label">Platform</div><div class="ctx-value">Mobile (iOS + Android)</div></div>
+</div>
+
+<div class="content">
+
+  <!-- ========== SECCIÓN 01: EL PROBLEMA REAL ========== -->
+  <section class="section reveal">
+    <!-- Encabezado con número de sección y título -->
+    <div class="cols">
+      <div class="sec-num">01 / 05</div>
+      <h2 class="sec-title">The <em>real</em> problem</h2>
+    </div>
+    <!-- Contenido de la sección con contexto -->
+    <div class="cols">
+      <!-- Etiqueta lateral indicando el tipo de contenido -->
+      <div class="side-label">Context</div>
+      <div>
+        <!-- Párrafo introductorio explicando los datos iniciales -->
+        <p class="body-text">The data showed a clear drop-off, but it didn't explain <strong>why.</strong> My first instinct was to simplify the form — fewer fields, cleaner layout. I was wrong. Before touching any pixels, I ran 6 user interviews with accountants and SME owners who use Alegra daily.</p>
+        <!-- Párrafo con descubrimiento clave de la investigación -->
+        <p class="body-text">What I found: the problem wasn't the UI. It was <strong>mental load.</strong> Users didn't understand what "reconciling" meant in their day-to-day. The feature was designed for accountants, but 70% of users were business owners with no accounting background.</p>
+        <!-- Bloque de insight: cita directa de un usuario que resume el problema emocional -->
+        <div class="insight">
+          <p class="insight-q">"I don't know if I'm doing this right. <em>It feels like I could break something.</em>"</p>
+          <div class="insight-src">User interview · SME owner · Session 3 of 6</div>
+        </div>
+        <!-- Párrafo concluyente que redefine el problema -->
+        <p class="body-text">That quote changed everything. The problem wasn't complexity — it was <strong>lack of confidence.</strong> The redesign needed to make users feel in control, not just make the UI prettier.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 02: LOS DATOS ========== -->
+  <section class="section reveal">
+    <!-- Encabezado con número de sección y título -->
+    <div class="cols">
+      <div class="sec-num">02 / 05</div>
+      <h2 class="sec-title">What the <em>data</em> said</h2>
+    </div>
+    <!-- Contenido de la sección con análisis de datos -->
+    <div class="cols">
+      <!-- Etiqueta lateral indicando que esto es investigación -->
+      <div class="side-label">Research</div>
+      <div>
+        <!-- Párrafo explicando el análisis de datos y comportamiento de usuarios -->
+        <p class="body-text">Beyond interviews, I mapped the full analytics funnel — where users dropped, how long they spent on each step, and whether they came back. <strong>42% tried again within 48 hours</strong>, which told me motivation wasn't the issue. They wanted to complete it. They just couldn't.</p>
+        <!-- Bloque con visualización de embudo (funnel) -->
+        <div class="img-block">
+          <!-- Área de imagen con barras del embudo -->
+          <div class="img-area light">
+            <div class="funnel">
+              <!-- Cada barra representa un paso del flujo -->
+              <div class="funnel-bar" style="height:100%;opacity:.9;"></div>
+              <div class="funnel-bar" style="height:75%;opacity:.7;"></div>
+              <!-- Barra principal donde ocurre la caída más grande -->
+              <div class="funnel-bar drop" style="height:33%;opacity:.9;">
+                <div class="funnel-drop-label">↓ 67% drop</div>
+              </div>
+              <div class="funnel-bar" style="height:28%;opacity:.5;"></div>
+              <div class="funnel-bar" style="height:18%;opacity:.4;"></div>
+            </div>
+          </div>
+          <!-- Caption explicando el gráfico y la insights -->
+          <div class="caption">
+            <p class="cap-desc">Funnel analysis — drop-off concentrated at step 3 (transaction matching), not at the entry point as initially assumed.</p>
+            <!-- Conclusión clave extraída de los datos -->
+            <div class="cap-decision">The biggest drop happened mid-flow, not at the start. This ruled out "first impression" as the cause and pointed to a specific cognitive bottleneck.</div>
+          </div>
+        </div>
+        <!-- Párrafo sobre auditoría competitiva -->
+        <p class="body-text">I also ran a <strong>competitive audit</strong> of how Xero, QuickBooks, and Fintoc handle reconciliation for non-accountants. The pattern was clear: the best experiences use progressive disclosure — show only what's needed at each step, celebrate small wins.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 03: LA DECISIÓN DIFÍCIL ========== -->
+  <section class="section reveal">
+    <!-- Encabezado con número de sección y título -->
+    <div class="cols">
+      <div class="sec-num">03 / 05</div>
+      <h2 class="sec-title">The <em>hard</em> decision</h2>
+    </div>
+    <!-- Contenido presentando las opciones de diseño -->
+    <div class="cols">
+      <!-- Etiqueta lateral indicando que esto son opciones exploradas -->
+      <div class="side-label">Options</div>
+      <div>
+        <!-- Párrafo introductorio sobre los prototipos -->
+        <p class="body-text">After synthesis, I had three directions. I prototyped all three with AI tools (Claude + Cursor) to test with users in under a week — something that would have taken a full sprint before.</p>
+        <!-- Contenedor con las tres opciones exploradas -->
+        <div class="options">
+          <!-- OPCIÓN A: Solución obvia pero insuficiente -->
+          <div class="opt">
+            <div class="opt-label">Option A</div>
+            <div class="opt-title">Simplify the form</div>
+            <p class="opt-desc">Reduce fields, improve visual hierarchy. The "obvious" fix based on first instinct.</p>
+          </div>
+          <!-- OPCIÓN B: Mejor experiencia pero más trabajo -->
+          <div class="opt">
+            <div class="opt-label">Option B</div>
+            <div class="opt-title">Guided wizard</div>
+            <p class="opt-desc">Step-by-step flow with contextual help. More dev effort, higher confidence for users.</p>
+          </div>
+          <!-- OPCIÓN C: Ganadora - Aprovecha IA para reducir carga de usuario -->
+          <div class="opt chosen">
+            <div class="opt-label">Option C</div>
+            <div class="opt-title">Smart matching + confidence layer</div>
+            <p class="opt-desc">AI-assisted transaction matching + progress indicators + plain-language confirmations.</p>
+            <!-- Explicación de por qué se eligió esta opción -->
+            <div class="opt-why">Chosen because testing showed users needed to feel the system was "doing work with them." Options A and B still put the responsibility on the user. C shifted the load.</div>
+          </div>
+        </div>
+        <!-- Párrafo explicando la ejecución y roadmap -->
+        <p class="body-text">Option C required more dev effort. We shipped a reduced version in the first release — the confidence layer and plain-language copy — and kept the smart matching for v2.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 04: ANTES Y DESPUÉS ========== -->
+  <section class="section reveal">
+    <!-- Encabezado con número de sección y título -->
+    <div class="cols">
+      <div class="sec-num">04 / 05</div>
+      <h2 class="sec-title">Before <em>&</em> after</h2>
+    </div>
+    <!-- Contenido mostrando cambios de diseño -->
+    <div class="cols">
+      <!-- Etiqueta lateral indicando que esto es diseño -->
+      <div class="side-label">Design</div>
+      <div>
+        <!-- Párrafo introductorio sobre cambios basados en datos -->
+        <p class="body-text">Every change had a reason tied back to a specific user complaint or metric. Nothing was changed for aesthetics alone.</p>
+        <!-- Comparación antes/después en dos paneles -->
+        <div class="ba">
+          <!-- PANEL ANTES: Formulario sin estructura -->
+          <div class="ba-panel">
+            <span class="ba-lbl before">Before</span>
+            <!-- Mockup del diseño anterior -->
+            <div class="img-area light ba">
+              <div class="mock-form">
+                <div class="mock-form-label"></div>
+                <div class="mock-form-field"></div>
+                <div class="mock-form-field"></div>
+                <div class="mock-form-field"></div>
+                <div class="mock-form-field"></div>
+                <div class="mock-form-btn"></div>
+              </div>
+            </div>
+            <!-- Descripción de problemas del estado anterior -->
+            <div class="ba-note">All fields visible at once. No context or explanation. Users saw the full complexity immediately.</div>
+          </div>
+          <!-- PANEL DESPUÉS: Wizard paso a paso -->
+          <div class="ba-panel">
+            <span class="ba-lbl after">After</span>
+            <!-- Mockup del nuevo diseño -->
+            <div class="img-area dark ba">
+              <div class="mock-wizard">
+                <div class="mock-wizard-step">
+                  <div class="mock-wizard-num">1</div>
+                  <div class="mock-wizard-track"></div>
+                </div>
+                <div class="mock-wizard-card"></div>
+                <div class="mock-wizard-hint"></div>
+                <div class="mock-wizard-btn"></div>
+              </div>
+            </div>
+            <!-- Descripción de mejoras del nuevo diseño -->
+            <div class="ba-note">One step at a time. <span>Plain-language labels.</span> Progress indicator. System confirms before moving forward.</div>
+          </div>
+        </div>
+        <!-- Bloque mostrando vista de matching de transacciones -->
+        <div class="img-block">
+          <!-- Mockup de la interfaz de matching -->
+          <div class="img-area dark">
+            <div class="mock">
+              <div class="mock-bar"></div>
+              <!-- Tarjetas donde algunas están pre-matched (hl = highlighted) -->
+              <div class="mock-card hl"></div>
+              <div class="mock-card"></div>
+              <div class="mock-card"></div>
+              <div class="mock-card"></div>
+              <div class="mock-card"></div>
+              <div class="mock-card hl"></div>
+            </div>
+          </div>
+          <!-- Caption explicando el cambio y su impacto -->
+          <div class="caption">
+            <p class="cap-desc">Transaction matching view — highlighted cards are auto-matched. User only needs to confirm, not manually find pairs.</p>
+            <!-- Métrica de mejora: tiempo de finalización reducido -->
+            <div class="cap-decision">Shifting from "find the match" to "confirm the match" reduced cognitive load. Task completion time dropped from avg. 4.2 min to 1.8 min.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN 05: RESULTADOS Y APRENDIZAJES ========== -->
+  <section class="section reveal">
+    <!-- Encabezado con número de sección y título -->
+    <div class="cols">
+      <div class="sec-num">05 / 05</div>
+      <h2 class="sec-title">Results &<br><em>learnings</em></h2>
+    </div>
+    <!-- Contenido con métricas finales y conclusiones -->
+    <div class="cols">
+      <!-- Etiqueta lateral indicando que esto es el resultado final -->
+      <div class="side-label">Outcome</div>
+      <div>
+        <!-- Bloque de métricas clave del proyecto -->
+        <div class="results">
+          <!-- Reducción en el abandono del flujo -->
+          <div class="result"><div class="result-n">–<em>52</em>%</div><div class="result-l">Drop-off reduction</div></div>
+          <!-- Tiempo promedio de finalización -->
+          <div class="result"><div class="result-n"><em>1.8</em>m</div><div class="result-l">Avg. completion time</div></div>
+          <!-- Puntuación de satisfacción de usuarios -->
+          <div class="result"><div class="result-n">4.<em>6</em></div><div class="result-l">Satisfaction score /5</div></div>
+        </div>
+        <!-- Párrafo con contexto de entrega y impacto humano -->
+        <p class="body-text">The v1 shipped in 6 weeks. Smart matching launched 3 months later and further reduced manual effort by ~40%. The biggest win wasn't the metrics — it was seeing users complete the flow without asking for help for the first time.</p>
+        <!-- Sección de lecciones aprendidas -->
+        <div class="learnings">
+          <!-- LECCIÓN 1: Empatía sobre UI -->
+          <div class="learning">
+            <div class="l-num">01</div>
+            <p class="l-text"><strong>Start with the emotion, not the UI.</strong> The problem was "feeling scared of breaking something" — that insight came from a 30-minute interview, not from looking at screens.</p>
+          </div>
+          <!-- LECCIÓN 2: Prototipado con IA -->
+          <div class="learning">
+            <div class="l-num">02</div>
+            <p class="l-text"><strong>AI prototyping changed my process.</strong> Testing 3 directions in a week instead of 3 weeks meant we could make a real data-driven decision, not just a gut call.</p>
+          </div>
+          <!-- LECCIÓN 3: Visión completa vs scope creep -->
+          <div class="learning">
+            <div class="l-num">03</div>
+            <p class="l-text"><strong>What I'd do differently:</strong> Push for smart matching in v1. The scope negotiation took more time than the implementation would have. Ship the full vision if you can defend it with data.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- SECCIÓN NEXT CASE: Llamada a la acción para ver siguiente proyecto -->
+<div class="next reveal">
+  <div>
+    <!-- Etiqueta indicando que es el siguiente caso -->
+    <div class="next-label">Next case</div>
+    <!-- Título del siguiente proyecto -->
+    <div class="next-title">SME Business <em>Manager</em></div>
+  </div>
+  <!-- Botón para navegar al siguiente proyecto -->
+  <a href="portfolio-home.html" class="next-arrow">→</a>
+</div>
+
+<script>
+  // ========== CURSOR PERSONALIZADO ==========
+  // Obtiene el elemento del cursor personalizado
+  const cursor = document.getElementById('cursor');
+  let mx = 0, my = 0;
+
+  // Detecta el movimiento del mouse y actualiza las coordenadas
+  document.addEventListener('mousemove', function(e) {
+    mx = e.clientX;
+    my = e.clientY;
+  });
+
+  // Loop animado que actualiza la posición del cursor cada frame
+  (function loop() {
+    cursor.style.transform = `translate(${mx - cursor.offsetWidth / 2}px, ${my - cursor.offsetHeight / 2}px)`;
+    requestAnimationFrame(loop);
+  })();
+
+  // ========== EFECTO DE CURSOR EN ENLACES ==========
+  // Cuando el mouse entra en cualquier link, el cursor cambia de tamaño/estilo
+  document.querySelectorAll('a').forEach(function(el) {
+    el.addEventListener('mouseenter', function() { cursor.classList.add('on'); });
+    el.addEventListener('mouseleave', function() { cursor.classList.remove('on'); });
+  });
+
+  // ========== ANIMACIÓN DE REVEAL (FADE-IN AL SCROLL) ==========
+  // Todos los elementos con clase "reveal" aparecen con animación cuando entran en la pantalla
+  // Similar al home.html pero con threshold más bajo (0.08 vs 0.1) para activar más rápido
+  document.querySelectorAll('.reveal').forEach(function(el) {
+    new IntersectionObserver(function(entries, obs) {
+      entries.forEach(function(e) {
+        // Si el elemento es visible en el viewport, agregamos la clase 'in' que activa la animación
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          // Deja de observar el elemento ya que solo necesita animarse una vez
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 }).observe(el);
+  });
+</script>
+</body>
+</html>

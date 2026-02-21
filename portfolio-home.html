@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Define el conjunto de caracteres y viewport para compatibilidad móvil -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bermí — Product Designer</title>
+
+  <!-- Precarga de Google Fonts para mejor rendimiento -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Carga de fuentes: Syne (títulos), DM Mono (código), Fraunces (detalles) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@300;400&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,300&display=swap" rel="stylesheet">
+  <!-- Estilos principales del portfolio -->
+  <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<!-- Cursor personalizado que sigue el movimiento del mouse -->
+<div class="cursor" id="cursor"></div>
+
+<!-- NAVEGACIÓN: Barra superior con logo y menú principal -->
+<nav>
+  <a href="#" class="logo">ber<span>mi</span></a> <!-- Logo con enfásis en "mi" -->
+  <ul>
+    <li><a href="#">Work</a></li>      <!-- Link a proyectos -->
+    <li><a href="#">About</a></li>     <!-- Link a sección sobre mí -->
+    <li><a href="#">Contact</a></li>   <!-- Link a contacto -->
+  </ul>
+</nav>
+
+<!-- SECCIÓN HERO: Presentación principal con propuesta de valor -->
+<section class="hero">
+  <!-- Etiqueta de ubicación y profesión -->
+  <div class="hero-tag">Product Designer — Cali, CO</div>
+  <!-- Estado: disponibilidad para nuevas oportunidades -->
+  <div class="hero-status">Open to opportunities</div>
+  <!-- Título principal con énfasis en "data" -->
+  <h1 class="hero-title">Designing<br>with <em>data,</em><br>building with code.</h1>
+  <!-- Sección inferior con descripción y hint de scroll -->
+  <div class="hero-bottom">
+    <!-- Descripción breve del expertise -->
+    <p class="hero-desc">Product Designer connecting <strong>design, data, and code.</strong> I make decisions based on what users express and what metrics reveal — and I can develop what I design.</p>
+    <!-- Indicador visual para invitar al usuario a desplazarse -->
+    <div class="scroll-hint">Scroll to work</div>
+  </div>
+</section>
+
+<!-- SECCIÓN DE PROYECTOS: Grid de casos de estudio seleccionados -->
+<section class="projects">
+  <!-- Encabezado con título y cantidad de casos -->
+  <div class="projects-header reveal">
+    <h2 class="projects-title">Selected <em>work</em></h2>
+    <span class="projects-count">04 cases</span>
+  </div>
+  <!-- Grid que contiene todas las tarjetas de proyectos -->
+  <div class="grid">
+
+    <!-- TARJETA DE PROYECTO 1: Banking Reconciliation Redesign -->
+    <a href="portfolio-case.html" class="case" data-n="1">
+      <!-- Patrón decorativo de fondo -->
+      <div class="case-pattern"></div>
+      <!-- Contenedor con información del proyecto -->
+      <div class="case-inner">
+        <!-- Sección superior: número y etiquetas de especialidades -->
+        <div class="case-top">
+          <span class="case-num">01 / 04</span>
+          <!-- Tags que indican las disciplinas utilizadas -->
+          <div class="case-tags">
+            <span class="tag">UX Research</span>
+            <span class="tag">Mobile</span>
+            <span class="tag">AI Proto</span>
+          </div>
+        </div>
+        <!-- Sección inferior: empresa, título y CTA -->
+        <div>
+          <div class="case-co">Alegra · 2024</div>
+          <h3 class="case-title">Banking<br>Reconciliation<br>Redesign</h3>
+          <div class="case-cta">View case</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- TARJETA DE PROYECTO 2: Proyecto Mia -->
+    <a href="portfolio-case.html" class="case" data-n="2">
+      <div class="case-pattern"></div>
+      <div class="case-inner">
+        <div class="case-top">
+          <span class="case-num">02 / 04</span>
+          <div class="case-tags">
+            <span class="tag">UX/UI Design</span>
+            <span class="tag">Social Impact</span>
+          </div>
+        </div>
+        <div>
+          <div class="case-co">Personal Project</div>
+          <h3 class="case-title">Proyecto<br>Mia</h3>
+          <div class="case-cta">View case</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- TARJETA DE PROYECTO 3: Bestie -->
+    <a href="portfolio-case.html" class="case" data-n="3">
+      <div class="case-pattern"></div>
+      <div class="case-inner">
+        <div class="case-top">
+          <span class="case-num">03 / 04</span>
+          <div class="case-tags">
+            <span class="tag">UX/UI Design</span>
+            <span class="tag">Fintech</span>
+          </div>
+        </div>
+        <div>
+          <div class="case-co">Personal Project</div>
+          <h3 class="case-title">Bestie</h3>
+          <div class="case-cta">View case</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- TARJETA DE PROYECTO 4: Piasa Redesign -->
+    <a href="portfolio-case.html" class="case" data-n="4">
+      <div class="case-pattern"></div>
+      <div class="case-inner">
+        <div class="case-top">
+          <span class="case-num">04 / 04</span>
+          <div class="case-tags">
+            <span class="tag">UI Design</span>
+            <span class="tag">Redesign</span>
+          </div>
+        </div>
+        <div>
+          <div class="case-co">300Bees · 2024</div>
+          <h3 class="case-title">Piasa<br>Redesign</h3>
+          <div class="case-cta">View case</div>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- SECCIÓN DE MÉTRICAS: Indicadores de experiencia y logros -->
+<div class="metrics reveal">
+  <!-- Número de entrevistas de usuario realizadas -->
+  <div class="metric"><div class="metric-n">15<span>+</span></div><div class="metric-l">User interviews conducted</div></div>
+  <!-- Videos de usuario analizados -->
+  <div class="metric"><div class="metric-n">20<span>+</span></div><div class="metric-l">User recordings analyzed</div></div>
+  <!-- Prototipos con IA validados con usuarios -->
+  <div class="metric"><div class="metric-n">10<span>+</span></div><div class="metric-l">AI prototypes validated</div></div>
+  <!-- Proyectos completados y en producción -->
+  <div class="metric"><div class="metric-n">30<span>+</span></div><div class="metric-l">Websites & apps shipped</div></div>
+</div>
+
+<!-- SECCIÓN ABOUT: Información personal y habilidades -->
+<section class="about reveal">
+  <!-- Información biográfica y profesional -->
+  <div>
+    <div class="about-lbl">About</div>
+    <h2 class="about-title">Design is a<br><em>hypothesis.</em><br>Data proves it.</h2>
+    <p class="about-text">I'm Juan Camilo — Product Designer with a Bachelor's in Interactive Media Design from Universidad Icesi. I've shipped 30+ websites and apps across Latin America, the US, and Asia. Currently at Alegra building fintech products with AI prototyping tools like Claude Code, Antigravity, and Figma MCP. Bilingual ES/EN.</p>
+  </div>
+  <!-- Grid de habilidades y especialidades -->
+  <div class="skills">
+    <!-- Habilidad: Investigación de usuarios -->
+    <div class="skill"><div class="skill-name">Research</div><div class="skill-desc">User interviews · Heatmaps · Recordings</div></div>
+    <!-- Habilidad: Prototipado con IA -->
+    <div class="skill"><div class="skill-name">AI Proto</div><div class="skill-desc">Claude Code · Antigravity · Figma MCP</div></div>
+    <!-- Habilidad: Desarrollo frontend -->
+    <div class="skill"><div class="skill-name">Code</div><div class="skill-desc">HTML/CSS · JS/TS · React</div></div>
+    <!-- Habilidad: Diseño visual y sistemas -->
+    <div class="skill"><div class="skill-name">Design</div><div class="skill-desc">Figma · Design Systems · Motion</div></div>
+  </div>
+</section>
+
+<!-- FOOTER: Llamada a la acción y contacto -->
+<footer>
+  <!-- Texto de invitación para colaborar -->
+  <div class="footer-cta">Let's work <em>together.</em></div>
+  <!-- Email de contacto -->
+  <a href="mailto:camilo22601@gmail.com" class="footer-email">camilo22601@gmail.com</a>
+</footer>
+
+<script>
+  // ========== CURSOR PERSONALIZADO ==========
+  // Obtiene el elemento del cursor personalizado
+  const cursor = document.getElementById('cursor');
+  let mx = 0, my = 0;
+
+  // Detecta el movimiento del mouse y actualiza las coordenadas
+  document.addEventListener('mousemove', function(e) {
+    mx = e.clientX;
+    my = e.clientY;
+  });
+
+  // Loop animado que actualiza la posición del cursor cada frame
+  (function loop() {
+    cursor.style.transform = `translate(${mx - cursor.offsetWidth / 2}px, ${my - cursor.offsetHeight / 2}px)`;
+    requestAnimationFrame(loop);
+  })();
+
+  // ========== EFECTO DE CURSOR EN ELEMENTOS INTERACTIVOS ==========
+  // Cuando el mouse entra en un link o tarjeta de proyecto, el cursor cambia de tamaño/estilo
+  document.querySelectorAll('a, .case').forEach(function(el) {
+    el.addEventListener('mouseenter', function() { cursor.classList.add('on'); });
+    el.addEventListener('mouseleave', function() { cursor.classList.remove('on'); });
+  });
+
+  // ========== ANIMACIÓN DE REVEAL (FADE-IN AL SCROLL) ==========
+  // Todos los elementos con clase "reveal" aparecen con animación cuando entran en la pantalla
+  document.querySelectorAll('.reveal').forEach(function(el) {
+    new IntersectionObserver(function(entries, obs) {
+      entries.forEach(function(e) {
+        // Si el elemento es visible en el viewport, agregamos la clase 'in' que activa la animación
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          // Deja de observar el elemento ya que solo necesita animarse una vez
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 }).observe(el);
+  });
+</script>
+</body>
+</html>
